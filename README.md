@@ -1,10 +1,10 @@
 # Portafolio – Carlos Alberto Lazo Quispe
 
-## Publicar con GitHub Pages
-1. Crea un repositorio público llamado exactamente `TU-USUARIO.github.io`.
-2. Sube `index.html` a la raíz del repositorio.
-3. Entra a **Settings → Pages**.
-4. En **Build and deployment**, elige **Deploy from a branch**, rama `main`, carpeta `/ (root)` y guarda.
-5. La web aparecerá en `https://TU-USUARIO.github.io`.
+## Actualizar el sitio publicado
+1. Descomprime este ZIP.
+2. En tu repositorio `calazoq-ui.github.io`, pulsa **Add file → Upload files**.
+3. Sube el archivo `index.html` y la carpeta `assets` completa (contiene las cinco imágenes).
+4. Confirma que `assets` quede al mismo nivel que `index.html`.
+5. Pulsa **Commit changes**. GitHub Pages actualizará el sitio automáticamente.
 
-Antes de publicar, revisa que no haya información confidencial. No subas esquemáticos completos, archivos de fabricación, firmware propietario ni documentación interna de terceros.
+No publiques archivos confidenciales, esquemáticos completos, archivos de fabricación ni firmware propietario. Confirma que tienes autorización para publicar las fotografías tomadas en instalaciones o proyectos de empresa.
